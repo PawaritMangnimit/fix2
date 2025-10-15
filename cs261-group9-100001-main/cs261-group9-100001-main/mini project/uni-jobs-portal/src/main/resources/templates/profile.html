@@ -1,0 +1,19 @@
+<html lang="th"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+</head>
+<body>
+<h2>Profile</h2>
+
+<p>
+    Username: <span sec:authentication="name"></span><br/>
+    Role: <span sec:authentication="principal.authorities"></span>
+</p>
+
+<a th:href="@{/}">กลับหน้า Home</a>
+</body>
+</html>
